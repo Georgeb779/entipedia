@@ -61,7 +61,7 @@
   },
   "devDependencies": {
     "@rollup/plugin-inject": "^5.0.5",
-    "@smithy/types": "^3.0.0",
+    "@smithy/types": "^4.9.0",
     "@types/bcrypt": "^6.0.0",
     "@types/lodash": "^4.17.20",
     "@types/lodash-es": "^4.17.12",
